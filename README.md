@@ -82,14 +82,7 @@ Retail-Sales-Analysis/
 │
 ├── Retail_Sales_Project.py
 ├── Online_Retail.xlsx
-│
-└── outputs/
-    ├── top_products_by_revenue.png
-    ├── monthly_sales_trend.png
-    ├── customer_tiers.png
-    ├── country_revenue.png
-    ├── CSV Reports
-    └── Cleaned Dataset
+
 ```
 
 ## ▶️ How to Run the Project
